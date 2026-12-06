@@ -1,0 +1,6 @@
+client_id,client_name,sector,relationship_partner,payment_terms_days,unbilled_wip,debtors,daily_billing,wip_days,debtor_days,lockup_days,fees_billed_12m,hours_12m,rate_realisation,billing_realisation,overall_realisation,discount_given_gbp,writeoffs_gbp,matters,closed_matters_reviewed,matters_over_budget,rate_freeze
+C01,Northwind Energy plc,Energy,A. Patel,30,440117.0,108194.65,9245.846,47.602,11.702,59.304,2706325.87,4509.2,0.888,0.922,0.819,426631.2,228290.93,9,0.0,0.0,False
+C02,Helix Pharmaceuticals,Life Sciences,J. Morgan,45,679398.1,395285.97,8478.425,80.133,46.623,126.755,2220815.35,4385.1,0.837,0.92,0.77,602034.8,194411.75,12,4.0,1.0,False
+C03,Aurora Banking Group,Financial Services,S. Okafor,60,604263.0,1032878.38,8268.496,73.08,124.917,197.997,2184051.21,4494.8,0.797,0.905,0.721,770994.0,229686.79,10,4.0,1.0,True
+C04,Kestrel Logistics,Transport,R. Chen,30,228003.9,219489.88,11547.592,19.745,19.007,38.752,3739088.59,5480.9,0.912,0.938,0.856,405598.8,247778.71,10,5.0,2.0,False
+C05,Meridian Telecom,TMT,L. Fischer,45,1948208.4,533122.65,11806.82,165.007,45.154,210.161,2022705.81,5850.3,0.874,0.857,0.749,622355.6,338575.19,10,4.0,1.0,False
