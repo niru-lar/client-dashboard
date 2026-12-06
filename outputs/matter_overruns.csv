@@ -1,6 +1,6 @@
 matter_id,client_id,practice,fee_type,open_month,planned_end_month,status,budget_hours,actual_hours,variance_pct,client_name
-M026,C03,Employment,Hourly,2026-04,2026-09,Closed,945,1399.7,0.481,Aurora Banking Group
-M048,C05,Tax,Hourly,2026-03,2026-07,Closed,587,834.2,0.421,Meridian Telecom
-M037,C04,Disputes,Capped,2026-02,2026-10,Closed,998,1357.1,0.36,Kestrel Logistics
-M020,C02,Tax,Hourly,2025-12,2026-05,Closed,273,319.7,0.171,Helix Pharmaceuticals
-M034,C04,Disputes,Hourly,2026-05,2026-08,Closed,855,990.5,0.158,Kestrel Logistics
+M026,C03,Employment,Hourly,2026-04,2026-09,Closed,945,1399.7,0.481,Client C
+M048,C05,Tax,Hourly,2026-03,2026-07,Closed,587,834.2,0.421,Client E
+M037,C04,Disputes,Capped,2026-02,2026-10,Closed,998,1357.1,0.36,Client D
+M020,C02,Tax,Hourly,2025-12,2026-05,Closed,273,319.7,0.171,Client B
+M034,C04,Disputes,Hourly,2026-05,2026-08,Closed,855,990.5,0.158,Client D
