@@ -1,5 +1,5 @@
 """
-Key client financial health analysis.
+Client financial health analysis.
 
 Reads the synthetic data in ../data and produces, as at the reporting date:
     outputs/client_scorecard.csv   - one row per client with the core KPIs
@@ -232,7 +232,7 @@ def build_charts(sc, trend, aged):
     chart_realisation(sc, axes[0, 1])
     chart_trend(trend, sc, axes[1, 0])
     chart_aged(aged, sc, axes[1, 1])
-    fig.suptitle("Key Client Financial Health  ·  synthetic data", x=0.02, ha="left",
+    fig.suptitle("Client Financial Health  ·  synthetic data", x=0.02, ha="left",
                  fontsize=15, fontweight="bold", color=TEXT)
     fig.tight_layout(rect=(0, 0, 1, 0.96), h_pad=3, w_pad=3)
     fig.savefig(CHARTS / "dashboard.png", facecolor="white")
@@ -251,7 +251,7 @@ def build_charts(sc, trend, aged):
 
 def write_insights(sc, aged, overruns):
     gbp = lambda v: f"£{v/1000:,.0f}k"
-    lines = ["# Key client insights (synthetic data, as at 30 Nov 2026)", ""]
+    lines = ["# Client insights (synthetic data, as at 30 Nov 2026)", ""]
     worst = sc.sort_values("lockup_days", ascending=False)
     lines.append("## Lock-up")
     for cid, r in worst.iterrows():

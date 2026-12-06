@@ -1,8 +1,9 @@
 """
-Generate a fully synthetic dataset for five fictional law-firm key clients.
+Generate a fully synthetic dataset for five fictional law-firm clients.
 
-Nothing here comes from a real firm: client names, partners, rates and
-volumes are invented, and random noise is seeded so the output is reproducible.
+Nothing here comes from a real firm: clients and partners are labelled
+generically (Client A-E, Partner A-E), rates and volumes are invented, and
+random noise is seeded so the output is reproducible.
 
 Outputs (in ../data):
     clients.csv        - client master: sector, relationship partner, payment terms
@@ -31,11 +32,11 @@ GRADE_MIX = np.array([0.12, 0.10, 0.23, 0.35, 0.20])  # share of hours by grade
 # behaviour knobs make each client tell a different story
 CLIENTS = pd.DataFrame([
     # id, name, sector, partner, discount, terms, billing_lag, pay_lag, writeoff, freeze
-    ["C01", "Northwind Energy plc", "Energy", "A. Patel", 0.10, 30, 2, 35, 0.03, False],
-    ["C02", "Helix Pharmaceuticals", "Life Sciences", "J. Morgan", 0.15, 45, 2, 50, 0.06, False],
-    ["C03", "Aurora Banking Group", "Financial Services", "S. Okafor", 0.20, 60, 3, 95, 0.09, True],
-    ["C04", "Kestrel Logistics", "Transport", "R. Chen", 0.08, 30, 1, 28, 0.02, False],
-    ["C05", "Meridian Telecom", "TMT", "L. Fischer", 0.12, 45, 4, 70, 0.12, False],
+    ["C01", "Client A", "Energy", "Partner A", 0.10, 30, 2, 35, 0.03, False],
+    ["C02", "Client B", "Life Sciences", "Partner B", 0.15, 45, 2, 50, 0.06, False],
+    ["C03", "Client C", "Financial Services", "Partner C", 0.20, 60, 3, 95, 0.09, True],
+    ["C04", "Client D", "Transport", "Partner D", 0.08, 30, 1, 28, 0.02, False],
+    ["C05", "Client E", "TMT", "Partner E", 0.12, 45, 4, 70, 0.12, False],
 ], columns=["client_id", "client_name", "sector", "relationship_partner",
             "headline_discount", "payment_terms_days", "billing_lag_months",
             "avg_days_to_pay", "typical_writeoff", "rate_freeze"])
