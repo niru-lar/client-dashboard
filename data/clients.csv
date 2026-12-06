@@ -1,6 +1,6 @@
 client_id,client_name,sector,relationship_partner,payment_terms_days
-C01,Northwind Energy plc,Energy,A. Patel,30
-C02,Helix Pharmaceuticals,Life Sciences,J. Morgan,45
-C03,Aurora Banking Group,Financial Services,S. Okafor,60
-C04,Kestrel Logistics,Transport,R. Chen,30
-C05,Meridian Telecom,TMT,L. Fischer,45
+C01,Client A,Energy,Partner A,30
+C02,Client B,Life Sciences,Partner B,45
+C03,Client C,Financial Services,Partner C,60
+C04,Client D,Transport,Partner D,30
+C05,Client E,TMT,Partner E,45
