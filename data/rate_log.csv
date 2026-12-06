@@ -1,0 +1,26 @@
+client_id,grade,standard_rate,agreed_rate,discount_pct,effective_from,expires,rate_freeze,approved_by
+C01,Partner,1350,1174.0,0.13,2025-05-01,2027-04-30,False,Relationship Partner
+C01,Counsel,1100,978.0,0.111,2025-05-01,2027-04-30,False,Relationship Partner
+C01,Senior Associate,950,857.0,0.098,2025-05-01,2027-04-30,False,Relationship Partner
+C01,Associate,750,664.0,0.114,2025-05-01,2027-04-30,False,Relationship Partner
+C01,Trainee,450,401.0,0.108,2025-05-01,2027-04-30,False,Relationship Partner
+C02,Partner,1350,1107.0,0.18,2025-05-01,2027-04-30,False,Pricing Committee
+C02,Counsel,1100,953.0,0.134,2025-05-01,2027-04-30,False,Relationship Partner
+C02,Senior Associate,950,789.0,0.169,2025-05-01,2027-04-30,False,Pricing Committee
+C02,Associate,750,630.0,0.16,2025-05-01,2027-04-30,False,Pricing Committee
+C02,Trainee,450,378.0,0.161,2025-05-01,2027-04-30,False,Pricing Committee
+C03,Partner,1350,1040.0,0.23,2025-05-01,2028-04-30,True,Pricing Committee
+C03,Counsel,1100,896.0,0.185,2025-05-01,2028-04-30,True,Pricing Committee
+C03,Senior Associate,950,762.0,0.198,2025-05-01,2028-04-30,True,Pricing Committee
+C03,Associate,750,604.0,0.195,2025-05-01,2028-04-30,True,Pricing Committee
+C03,Trainee,450,352.0,0.217,2025-05-01,2028-04-30,True,Pricing Committee
+C04,Partner,1350,1202.0,0.11,2025-05-01,2027-04-30,False,Relationship Partner
+C04,Counsel,1100,1005.0,0.086,2025-05-01,2027-04-30,False,Relationship Partner
+C04,Senior Associate,950,862.0,0.093,2025-05-01,2027-04-30,False,Relationship Partner
+C04,Associate,750,692.0,0.078,2025-05-01,2027-04-30,False,Relationship Partner
+C04,Trainee,450,419.0,0.069,2025-05-01,2027-04-30,False,Relationship Partner
+C05,Partner,1350,1148.0,0.15,2025-05-01,2027-04-30,False,Pricing Committee
+C05,Counsel,1100,966.0,0.122,2025-05-01,2027-04-30,False,Relationship Partner
+C05,Senior Associate,950,852.0,0.103,2025-05-01,2027-04-30,False,Relationship Partner
+C05,Associate,750,650.0,0.133,2025-05-01,2027-04-30,False,Relationship Partner
+C05,Trainee,450,394.0,0.125,2025-05-01,2027-04-30,False,Relationship Partner
